@@ -2,7 +2,7 @@
 
 Repository for the **UBC CPSC 540 (Machine Learning)** Fall 2026 final project: evaluating **Random Forest (RF)** and **Support Vector Machine (SVM)** on 10 m **Sentinel-2 Level-2A** imagery over Point Grey & the UBC Vancouver campus (`EPSG:32610`, 8 km × 8 km, September 16, 2026), with spatially independent 500 m block validation (50 m guard band), class-imbalance analysis, and GLCM texture / VIF ablations.
 
-![Result Overview](Figures/Maps_Charts/004_Main_Map.png "Sentinel-2 Land Cover Classification: RF vs. SVM (Point Grey / UBC)")
+![Result Overview](Figures/FINAL_FIGURES/004_Main_Map.png "Sentinel-2 Land Cover Classification: RF vs. SVM (Point Grey / UBC)")
 
 ---
 
